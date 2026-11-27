@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>我的第一個網站</title>
+  <!-- 設定網站小圖示 -->
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <!-- 引入 CSS 樣式檔 -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <main class="card">
+    <h1>你好，歡迎來到我的網站！</h1>
+    <p class="subtitle">這是我使用 HTML、CSS 與 JavaScript 建立的第一個網頁。</p>
+
+    <div class="interactive-box">
+      <p>目前按讚次數：<span id="like-count">0</span></p>
+      <button id="like-btn" class="btn primary">👍 幫我按個讚</button>
+      <button id="theme-btn" class="btn secondary">🌙 切換深色模式</button>
+    </div>
+  </main>
+
+  <!-- 在 body 結束前引入 JS，確保 HTML 元素都已載入完成 -->
+  <script src="js/script.js"></script>
+</body>
+</html>
